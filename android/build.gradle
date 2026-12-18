@@ -28,7 +28,7 @@ subprojects {
   if (name.contains('thirteen-labs_react-native-mediastore') || name.contains('react-native-mediastore')) {
     tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
       kotlinOptions {
-        freeCompilerArgs += "-Xno-receiver-assertions"
+        languageVersion = '1.9'
       }
     }
   }
